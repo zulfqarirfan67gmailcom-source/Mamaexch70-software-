@@ -1,0 +1,6 @@
+{
+  "name": "MAMAEXCH70 - Big Auto Sheet",
+  "description": "Single-page sports book ledger and Big Auto Sheet software with live Lambi & Fancy desk, Party Khata, auto-settlement, EN/Urdu toggle, and virtual demo credits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

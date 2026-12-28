@@ -1,0 +1,355 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-urdu: "Noto Sans Arabic", "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  [dir="rtl"] {
+    font-family: var(--font-urdu);
+  }
+}
+
+.brand-logo-shadow {
+  text-shadow:
+    0 2px 0 rgba(0, 0, 0, 0.95),
+    0 3px 8px rgba(0, 0, 0, 0.55);
+}
+
+.sky-header-gradient {
+  background: linear-gradient(180deg, #38bdf8 0%, #0ea5e9 55%, #0284c7 100%);
+}
+
+.filter-banner-gradient {
+  background: linear-gradient(90deg, #0369a1 0%, #0284c7 50%, #0369a1 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for horizontal strips & dense sheets */
+.sheet-scroll::-webkit-scrollbar {
+  height: 7px;
+  width: 7px;
+}
+
+.sheet-scroll::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+
+.sheet-scroll::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 4px;
+}
+
+.sheet-scroll::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* Classic Windows Desktop Software Theme — Exact Light Pink / Purple */
+.win-desktop-bg {
+  background-color: #f4d8e9;
+  color: #000000;
+  font-family: Tahoma, "Segoe UI", Arial, "Noto Sans Arabic", sans-serif;
+}
+
+.win-window {
+  background-color: #f9eaf3;
+  border-top: 2px solid #ffffff;
+  border-left: 2px solid #ffffff;
+  border-right: 2px solid #591c51;
+  border-bottom: 2px solid #591c51;
+}
+
+.win-bevel {
+  background-color: #f2d4e7;
+  border-top: 1px solid #fff5fb;
+  border-left: 1px solid #fff5fb;
+  border-right: 1px solid #78276b;
+  border-bottom: 1px solid #78276b;
+}
+
+.win-inset {
+  background-color: #ffffff;
+  border-top: 2px solid #78276b;
+  border-left: 2px solid #78276b;
+  border-right: 1px solid #fff5fb;
+  border-bottom: 1px solid #fff5fb;
+}
+
+.win-menubar {
+  background: linear-gradient(180deg, #9a347e 0%, #742264 55%, #511547 100%);
+  border-bottom: 2px solid #360c30;
+  border-top: 1px solid #f5b9dc;
+}
+
+.win-menu-btn {
+  background: linear-gradient(180deg, #fff4fa 0%, #f3cae2 100%);
+  color: #3d0f36;
+  border-top: 1px solid #ffffff;
+  border-left: 1px solid #ffffff;
+  border-right: 1px solid #591c51;
+  border-bottom: 1px solid #591c51;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.15;
+  padding: 4px 8px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.win-menu-btn:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #ebb4d6 100%);
+}
+
+.win-menu-btn:active,
+.win-menu-btn-active {
+  background: linear-gradient(180deg, #641b58 0%, #4b1241 100%);
+  color: #fde047;
+  border-top: 1px solid #2b0926;
+  border-left: 1px solid #2b0926;
+  border-right: 1px solid #f2b7da;
+  border-bottom: 1px solid #f2b7da;
+}
+
+.win-btn-yellow {
+  background: linear-gradient(180deg, #fef08a 0%, #facc15 58%, #eab308 100%);
+  color: #000000;
+  border-top: 2px solid #fef9c3;
+  border-left: 2px solid #fef9c3;
+  border-right: 2px solid #713f12;
+  border-bottom: 2px solid #713f12;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.win-btn-yellow:hover {
+  background: linear-gradient(180deg, #fef9c3 0%, #fde047 100%);
+}
+
+.win-btn-yellow:active {
+  border-top: 2px solid #713f12;
+  border-left: 2px solid #713f12;
+  border-right: 2px solid #fef9c3;
+  border-bottom: 2px solid #fef9c3;
+}
+
+.win-btn-yellow:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.win-btn-classic {
+  background: linear-gradient(180deg, #fff4fa 0%, #f0c2dd 100%);
+  color: #3d0f36;
+  border-top: 1px solid #ffffff;
+  border-left: 1px solid #ffffff;
+  border-right: 1px solid #591c51;
+  border-bottom: 1px solid #591c51;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.win-btn-classic:hover {
+  background: linear-gradient(180deg, #ffffff 0%, #e7a9ce 100%);
+}
+
+.win-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  color: #000000;
+  font-size: 11px;
+}
+
+.win-table th,
+.win-table td {
+  border: 1px solid #d9a7c7;
+  padding: 2px 5px;
+  line-height: 1.25;
+}
+
+.win-table thead th {
+  background: linear-gradient(180deg, #8e2d76 0%, #5c1a50 100%);
+  color: #ffffff;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.win-input {
+  background-color: #ffffff;
+  color: #000000;
+  border-top: 2px solid #78276b;
+  border-left: 2px solid #78276b;
+  border-right: 1px solid #f9eaf3;
+  border-bottom: 1px solid #f9eaf3;
+  padding: 2px 5px;
+  font-size: 12px;
+}
+
+.win-input:focus {
+  outline: 1px solid #9d174d;
+  background-color: #fffbeb;
+}
+
+.win-kpi-box {
+  background: #ffffff;
+  border-top: 2px solid #78276b;
+  border-left: 2px solid #78276b;
+  border-right: 2px solid #f9eaf3;
+  border-bottom: 2px solid #f9eaf3;
+}
+
+/* Live Multi-Strip Marquee Tickers (compositor-only GPU transforms) */
+@keyframes mama-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes mama-marquee-reverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: mama-marquee 34s linear infinite;
+}
+
+.ticker-track-fast {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: mama-marquee 26s linear infinite;
+}
+
+.ticker-track-reverse {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: mama-marquee-reverse 32s linear infinite;
+}
+
+.ticker-track-slow {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: mama-marquee 42s linear infinite;
+}
+
+.ticker-paused {
+  animation-play-state: paused !important;
+}
+
+.ticker-wrapper:hover .ticker-track,
+.ticker-wrapper:hover .ticker-track-fast,
+.ticker-wrapper:hover .ticker-track-reverse,
+.ticker-wrapper:hover .ticker-track-slow {
+  animation-play-state: paused;
+}
+
+@keyframes rate-flash-up {
+  0% {
+    background-color: #4ade80;
+    box-shadow: 0 0 0 2px #15803d inset;
+    color: #052e16;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent inset;
+  }
+}
+
+@keyframes rate-flash-down {
+  0% {
+    background-color: #fb7185;
+    box-shadow: 0 0 0 2px #be123c inset;
+    color: #4c0519;
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent inset;
+  }
+}
+
+.flash-up {
+  animation: rate-flash-up 0.75s ease-out;
+}
+
+.flash-down {
+  animation: rate-flash-down 0.75s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print-Only Full Sheet Mode */
+@media print {
+  @page {
+    size: landscape;
+    margin: 10mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  table {
+    border-collapse: collapse !important;
+    width: 100% !important;
+    font-size: 10.5px !important;
+  }
+
+  th,
+  td {
+    border: 1px solid #cbd5e1 !important;
+    padding: 4px 6px !important;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
